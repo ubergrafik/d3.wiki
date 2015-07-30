@@ -15,6 +15,7 @@
 ## Projects/experiments etc
 
 * [Gallery](/ubergrafik/d3/wiki/Gallery)
+* [Data repository](/ubergrafik/d3/wiki/Data)
 
 ## Tools
 * [Github](https://github.com)
