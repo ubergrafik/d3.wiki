@@ -1,0 +1,3 @@
+Repository for sharing data sets for various projects...
+
+* [Average image](http://bl.ocks.org/ubergrafik/18ed4d8dfe59e69ec633)
