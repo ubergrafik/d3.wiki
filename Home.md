@@ -13,7 +13,7 @@ This is a repository for learning/experiments etc. around all things D3, data vi
 * [Gist - how to](/ubergrafik/d3/wiki/Gist)
 * [Other visualisation tools]
 
-## Data sources - Great places to get data from.
+## Data sources
 * [http://blog.visual.ly/data-sources/](http://blog.visual.ly/data-sources/)
 * [https://app.enigma.io/signin](https://app.enigma.io/signin)
 * [https://en.wikipedia.org/wiki/Data.gov.uk](https://en.wikipedia.org/wiki/Data.gov.uk)
