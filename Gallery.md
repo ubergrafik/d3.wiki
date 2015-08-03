@@ -1,5 +1,6 @@
 Gallery of images, and examples etc.
 
+** Title
 <table>
 <tr valign="top">
     <td width="25%">Average image<br><a href="http://bl.ocks.org/ubergrafik/18ed4d8dfe59e69ec633"><img width="133" src="http://d3js.org/ex/box.png"></a></td>
