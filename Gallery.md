@@ -1,6 +1,6 @@
 Gallery
 
-
+<table>
 <tr valign="top">
     <td width="25%">Average image<br><a href="http://bl.ocks.org/ubergrafik/18ed4d8dfe59e69ec633"><img width="133" src="http://d3js.org/ex/box.png"></a></td>
     <td width="25%">Test area...<br><a href="http://bl.ocks.org/ubergrafik/9ddfbdb29eb9fd41e191"><img width="133" src="http://d3js.org/ex/bubble.png"></a></td>
