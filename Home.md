@@ -3,8 +3,8 @@
 ## Projects/experiments etc
 
 * [Gallery](/ubergrafik/d3/wiki/Gallery)
-* [Data repository](/ubergrafik/d3/wiki/Data)
 * [Interactive data visualisation for the web - book](/ubergrafik/d3/wiki/IDVbook)
+* [Data repository](/ubergrafik/d3/wiki/Data)
 
 ## Tools
 * [Github](https://github.com)
