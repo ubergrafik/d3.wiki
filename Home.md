@@ -11,6 +11,12 @@ This is a repository for learning/experiments etc. around all things D3, data vi
 * [d3js source code - (from http://d3js.org/)](http://d3js.org/)
 * [Github](https://github.com)
 * [Gist - how to](/ubergrafik/d3/wiki/Gist)
+* [Other visualisation tools]
+
+## Data sources - Great places to get data from.
+* [http://blog.visual.ly/data-sources/](http://blog.visual.ly/data-sources/)
+* [https://app.enigma.io/signin](https://app.enigma.io/signin)
+* [https://en.wikipedia.org/wiki/Data.gov.uk](https://en.wikipedia.org/wiki/Data.gov.uk)
 
 ## Resources
 * [d3js main site](http://d3js.org/)
