@@ -1,4 +1,4 @@
-Gallery
+Gallery of images, and examples etc.
 
 <table>
 <tr valign="top">
