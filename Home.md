@@ -8,12 +8,12 @@ This is a repository for learning/experiments etc. around all things D3, data vi
 * [Data repository](/ubergrafik/d3/wiki/Data)
 
 ## Tools
+* [d3js source code - (from http://d3js.org/)](http://d3js.org/)
 * [Github](https://github.com)
 * [Gist - how to](/ubergrafik/d3/wiki/Gist)
 
 ## Resources
-
-* [Introduction](http://d3js.org/)
+* [d3js main site](http://d3js.org/)
 * [Bostock Examples Gallery](https://github.com/mbostock/d3/wiki/Gallery)
 * [Tutorials and Talks](https://github.com/mbostock/d3/wiki/Tutorials)
 * [API Reference](https://github.com/mbostock/d3/wiki/API-Reference)
